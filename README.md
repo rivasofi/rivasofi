@@ -139,8 +139,7 @@ A **video-conferencing app with its own WebRTC implementation**, written in Rust
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=rivasofi&theme=date_night&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rivasofi&theme=date_night&show_icons=true&hide_border=true&layout=compact" alt="Top languages" />
+  <a href="https://www.githubstats.tech"><img alt="rivasofi's GitHub Stats" src="https://www.githubstats.tech/api/card?username=rivasofi&theme=sakura-blossom&size=default&show_name=1&show_grade=1&show_stars=0&show_commits=1&show_prs=1&show_issues=0&show_contributed=0&show_year=1&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
 </p>
 
 <p align="center">
